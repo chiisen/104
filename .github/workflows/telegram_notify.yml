@@ -9,6 +9,8 @@ on:
 
 jobs:
   telegram-notify:
+    # dependabot PR 取不到 secrets，避免通知步驟失敗
+    if: github.actor != 'dependabot[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: Telegram Notification
