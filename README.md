@@ -121,13 +121,10 @@ npm run build
 public
 ```
 
-### 🔑 環境變數設定
-為了確保 Node.js 版本一致，請新增以下環境變數：
+### 🔑 Node.js 版本設定
+Node.js 版本由 repo 根目錄的 `.node-version`（目前為 `22.23.4`）決定，Cloudflare Pages 會自動讀取，不需額外設定。
 
-![變數與秘密](./images/NODE_VERSION.png)
-
-- **變數名稱：** `NODE_VERSION`
-- **值：** `22.23.4`
+請不要在 Pages 專案另外設定 `NODE_VERSION` 環境變數，避免雲端與 repo 版本漂移；若先前已設定，請至 **Pages 專案 → Settings → Environment variables** 刪除。
 
 ---
 
