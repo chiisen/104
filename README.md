@@ -127,7 +127,7 @@ public
 ![變數與秘密](./images/NODE_VERSION.png)
 
 - **變數名稱：** `NODE_VERSION`
-- **值：** `20.11.0`
+- **值：** `22.23.4`
 
 ---
 
