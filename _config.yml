@@ -10,7 +10,7 @@
 # title 只放站名。site_serial 是這份經歷站自己的改版序號，會在標題旁顯示成標籤。
 # 它不是 Hexo 框架版號。框架版號看 package.json 的 dependencies.hexo（目前 ^8.1.2）。
 title: "👨 的經歷(Cloudflare + Hexo)"
-site_serial: "1.0.6"
+site_serial: "1.0.7"
 subtitle: "這是我的部落格"
 description: "我是工程師 Sam，這是我的部落格"
 keywords: "hexo, cloudflare"
